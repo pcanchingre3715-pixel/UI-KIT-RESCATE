@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI para el Sistema de Gestión de Rescates">
+    <title>Rescate UI Kit | Design System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>🐾 Rescate UI Kit</h1>
+            <p>Design System - Sistema de Gestión de Rescates</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Botones -->
+        <section class="section">
+            <h2>01. Botones</h2>
+            <p>Componentes para ejecutar acciones dentro del sistema.</p>
+
+            <div class="component-box">
+                <button class="btn btn-primary">Registrar rescate</button>
+                <button class="btn btn-secondary">Consultar casos</button>
+                <button class="btn btn-danger">Eliminar registro</button>
+            </div>
+        </section>
+
+        <!-- Formularios -->
+        <section class="section">
+            <h2>02. Formularios</h2>
+            <p>Campos para registrar información de animales rescatados.</p>
+
+            <div class="component-box form-container">
+                <div class="form-group">
+                    <label for="animal">Nombre del animal</label>
+                    <input type="text" id="animal"
+                           placeholder="Ej. Max">
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de animal</label>
+                    <select id="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option>Perro</option>
+                        <option>Gato</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción del caso</label>
+                    <textarea id="descripcion"
+                              placeholder="Describa la situación..."></textarea>
+                </div>
+
+                <button class="btn btn-primary" type="button">
+                    Guardar información
+                </button>
+            </div>
+        </section>
+
+        <!-- Tarjetas -->
+        <section class="section">
+            <h2>03. Tarjetas (Cards)</h2>
+            <p>Visualización de información de animales rescatados.</p>
+
+            <div class="cards-grid">
+
+                <article class="card">
+                    <div class="animal-icon">🐕</div>
+                    <div class="card-content">
+                        <span class="badge badge-high">Urgencia alta</span>
+                        <h3>Max</h3>
+                        <p><strong>Especie:</strong> Perro</p>
+                        <p><strong>Ubicación:</strong> Pedernales</p>
+                        <p><strong>Estado:</strong> En recuperación</p>
+                        <button class="btn btn-primary">Ver detalles</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icon">🐈</div>
+                    <div class="card-content">
+                        <span class="badge badge-medium">Urgencia media</span>
+                        <h3>Luna</h3>
+                        <p><strong>Especie:</strong> Gato</p>
+                        <p><strong>Ubicación:</strong> Manta</p>
+                        <p><strong>Estado:</strong> En observación</p>
+                        <button class="btn btn-primary">Ver detalles</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icon">🐶</div>
+                    <div class="card-content">
+                        <span class="badge badge-low">Urgencia baja</span>
+                        <h3>Rocky</h3>
+                        <p><strong>Especie:</strong> Perro</p>
+                        <p><strong>Ubicación:</strong> Bahia</p>
+                        <p><strong>Estado:</strong> Recuperado</p>
+                        <button class="btn btn-primary">Ver detalles</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Alertas -->
+        <section class="section">
+            <h2>04. Alertas y etiquetas (Badges)</h2>
+            <p>Indicadores visuales para identificar la urgencia de cada rescate.</p>
+
+            <div class="component-box">
+                <span class="badge badge-high">Alta</span>
+                <span class="badge badge-medium">Media</span>
+                <span class="badge badge-low">Baja</span>
+                <span class="badge badge-success">Rescatado</span>
+                <span class="badge badge-error">Pendiente</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Rescate UI Kit © 2026 | Sistema de Gestión de Rescates</p>
+        <p>Universidad Técnica de Manabí</p>
+    </footer>
+
+</body>
+</html>
