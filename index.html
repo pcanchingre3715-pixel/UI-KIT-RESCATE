@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Kit - Sistema de Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="ds-container">
+    <!-- Encabezado del Design System -->
+    <header class="ds-header">
+      <h1>Patitas UI Kit — Design System</h1>
+      <p>Biblioteca de componentes reutilizables en CSS3 puro para el sistema de gestión de rescates y adopciones.</p>
+    </header>
+
+    <!-- 1. Sección de Botones -->
+    <section class="ds-section" aria-labelledby="sec-botones">
+      <h2 id="sec-botones">1. Botones (.btn)</h2>
+      <div class="ds-row">
+        <button type="button" class="btn btn-primary">Registrar Rescate</button>
+        <button type="button" class="btn btn-secondary">Ver Historial</button>
+        <button type="button" class="btn btn-danger">Reportar Emergencia</button>
+        <button type="button" class="btn btn-primary" disabled>Deshabilitado</button>
+      </div>
+    </section>
+
+    <!-- 2. Sección de Formularios -->
+    <section class="ds-section" aria-labelledby="sec-formularios">
+      <h2 id="sec-formularios">2. Campos de Formulario (.form-control)</h2>
+      <form class="ds-row" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="nombre-animal" class="form-label">Nombre del animal</label>
+          <input
+            type="text"
+            id="nombre-animal"
+            class="form-control"
+            placeholder="Ej. Max, Luna, Toby..."
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="nivel-urgencia" class="form-label">Nivel de urgencia médica</label>
+          <select id="nivel-urgencia" class="form-control">
+            <option value="">Seleccione una opción...</option>
+            <option value="alta">Alta (Atención inmediata)</option>
+            <option value="media">Media (En observación)</option>
+            <option value="baja">Baja (Listo para adopción)</option>
+          </select>
+        </div>
+      </form>
+    </section>
+
+    <!-- 3. Sección de Alertas / Badges -->
+    <section class="ds-section" aria-labelledby="sec-badges">
+      <h2 id="sec-badges">3. Alertas de Urgencia (.badge)</h2>
+      <div class="ds-row">
+        <span class="badge badge-high">Urgencia Alta</span>
+        <span class="badge badge-medium">Urgencia Media</span>
+        <span class="badge badge-low">Urgencia Baja / Adoptable</span>
+      </div>
+    </section>
+
+    <!-- 4. Sección de Tarjetas de Animales -->
+    <section class="ds-section" aria-labelledby="sec-cards">
+      <h2 id="sec-cards">4. Tarjetas de Rescate y Adopción (.card)</h2>
+      <div class="ds-grid">
+        <!-- Tarjeta 1: Urgencia Alta -->
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80"
+            alt="Perro beagle rescatado"
+            class="card-img"
+          />
+          <div class="card-body">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Bruno</h3>
+                <p class="card-meta">Canino • Macho • 3 años</p>
+              </div>
+              <span class="badge badge-high">Alta</span>
+            </div>
+            <p class="card-text">
+              Rescatado en vía principal con deshidratación moderada. Requiere revisión veterinaria inmediata.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-secondary">Ficha Médica</button>
+            <button type="button" class="btn btn-danger">Atender</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Urgencia Media -->
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80"
+            alt="Gato europeo atigrado"
+            class="card-img"
+          />
+          <div class="card-body">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Nala</h3>
+                <p class="card-meta">Felino • Hembra • 1 año</p>
+              </div>
+              <span class="badge badge-medium">Media</span>
+            </div>
+            <p class="card-text">
+              En proceso de desparasitación y recuperación nutricional. Comportamiento dócil y sociable.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-secondary">Detalles</button>
+            <button type="button" class="btn btn-primary">Actualizar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Urgencia Baja -->
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80"
+            alt="Perro mestizo sonriendo"
+            class="card-img"
+          />
+          <div class="card-body">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Kira</h3>
+                <p class="card-meta">Canino • Hembra • 2 años</p>
+              </div>
+              <span class="badge badge-low">Baja</span>
+            </div>
+            <p class="card-text">
+              Esterilizada, vacunada al día y con excelente temperamento con niños. Lista para hogar definitivo.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-secondary">Historial</button>
+            <button type="button" class="btn btn-primary">Adoptar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
